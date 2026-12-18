@@ -1,17 +1,3 @@
----
-title: Speculative Decoding From Scratch
-emoji: ⚡
-colorFrom: yellow
-colorTo: red
-sdk: gradio
-sdk_version: 5.9.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: Speculative decoding with rejection sampling, 1.87x faster
-python_version: "3.10"
----
-
 # Speculative Decoding From Scratch
 
 Implements speculative decoding with a GPT 2 draft model, a larger verifier, and rejection sampling.
